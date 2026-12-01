@@ -6,8 +6,8 @@
 
 <p align="center">A free music player for Windows and the web. Now on iOS too.</p>
 
-- Website - https://villife.hs.vc/
-- Web player - https://web.villife.hs.vc/
+- Website - https://villife.org
+- Web player - https://web.villife.org
 - Releases - https://github.com/whatawhere/villife/releases
 - Desktop source - https://github.com/whatawhere/villife
 - iOS app - https://github.com/theVillife/villife-ios
