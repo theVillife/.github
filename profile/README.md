@@ -4,13 +4,14 @@
 
 <h1 align="center">Villife</h1>
 
-<p align="center">A free music player for Windows and the web. Now on iOS too.</p>
+<p align="center">Music player for Windows, Linux, MacOS, iOS, Android</p>
 
 - Website - https://villife.org
 - Web player - https://web.villife.org
 - Releases - https://github.com/whatawhere/villife/releases
 - Desktop source - https://github.com/whatawhere/villife
 - iOS app - https://github.com/theVillife/villife-ios
+- Android app - https://github.com/theVillife/villife-android
 
 ### About
 
